@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import PokemonCard from "./component/pokemonCard";
 import "./page.module.css";
 
 interface PokemonItem {
@@ -24,14 +25,8 @@ export default function Home(){
     <div>
 
   {pokemons.map((pokemon) =>{
-    const id = pokemon.url.split("/").filter(Boolean).pop();
-    
     return(
-      <div key={id}>
-        <ul>
-          <p>{id} {pokemon.name}</p>
-        </ul>
-        </div>
+     <PokemonCard key={pokemon.name} name={pokemon.name} url={pokemon.url}/>
   );
 })}
 </div>

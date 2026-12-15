@@ -1,0 +1,9 @@
+.card{
+    display: flex;
+    flex-direction: row;
+    margin-bottom: 10px;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid skyblue;
+    border-radius: 10px;
+}
