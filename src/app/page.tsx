@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react";
 import PokemonCard from "./component/pokemonCard";
-import "./page.module.css";
+import styles from "./page.module.css";
 
 interface PokemonItem {
   name : string;
@@ -21,14 +21,12 @@ export default function Home(){
       .then(data => setPokemon(data.results))
   }, []); 
   return(
-
-    <div>
-
+<div className={styles.list}>
   {pokemons.map((pokemon) =>{
     return(
      <PokemonCard key={pokemon.name} name={pokemon.name} url={pokemon.url}/>
   );
 })}
-</div>
+  </div>
 );
 }
