@@ -1,5 +1,6 @@
 "use client";
 import React from "react";
+import "./searchBar.css"
 
 interface searchItem{
     search: string,
@@ -10,7 +11,7 @@ export default function SearchBar({search, setSearch}: searchItem){
     const handleChange = (e: React.ChangeEvent<HTMLInputElement>) =>{setSearch(e.target.value)}
 
     return(
-        <div className="input">
+        <div>
             <input type="search" placeholder="Search..." value={search} onChange={handleChange} />
         </div>
     );
