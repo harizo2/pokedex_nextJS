@@ -4,3 +4,18 @@
   gap: 20px;
   margin-inline: 10px;
 }
+
+.barSearch{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    gap: 20px;
+}
+
+.barSearch button{
+    background-color: white;
+    padding: 5px;
+    border-radius: 10px;
+}
