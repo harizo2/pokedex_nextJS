@@ -36,17 +36,11 @@ export default function Home(){
       <SearchBar search= {search} setSearch= {setSearch}/>
       <button type="submit" onClick={searchButton}>🔍</button>
     </div>
-<div className={styles.list}>
-  {pokemons.map((pokemon) =>{
-    return(
       <div className={styles.list}>
         {filterPokemon.map((pokemon) => (
           <PokemonCard key={pokemon.name} name={pokemon.name} url={pokemon.url} />
         ))}
       </div>
-    );
-  })}
-  </div>
   </>
 );
 }
